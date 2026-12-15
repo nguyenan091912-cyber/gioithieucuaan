@@ -255,3 +255,127 @@ footer {
         height: 420px;
     }
 }
+/* Khung chứa form bo góc và đổ bóng nhẹ */
+.bw-item:has(.bw-form) {
+    background-color: #fafafa;
+    border: 1px solid #e5e7eb;
+    border-left: 4px solid #222;
+    border-radius: 12px;
+    padding: 24px 28px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+/* Bố cục các trường trong form */
+.bw-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group label {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Ô nhập liệu, ô chọn và vùng văn bản mềm mại */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #d4d4d8;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #18181b;
+    font-family: inherit;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #9ca3af;
+    font-size: 0.9rem;
+}
+
+/* Hiệu ứng khi di chuột và bấm vào ô nhập */
+.form-group input:hover,
+.form-group select:hover,
+.form-group textarea:hover {
+    border-color: #a1a1aa;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #27272a;
+    box-shadow: 0 0 0 3px rgba(24, 24, 27, 0.08);
+}
+
+/* Làm đẹp mũi tên ô chọn Chủ đề */
+.form-group select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2352525b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 38px;
+    cursor: pointer;
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+/* Nút Gửi lời nhắn bo góc & hiệu ứng mượt */
+.bw-btn {
+    align-self: flex-start;
+    padding: 11px 26px;
+    background-color: #18181b;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.bw-btn:hover {
+    background-color: #3f3f46;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+}
+
+.bw-btn:active {
+    transform: translateY(0);
+}
+/* Định dạng khung Video YouTube 16:9 mềm mại */
+.bw-video {
+    margin-top: 14px;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #d4d4d8;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.bw-video iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: none;
+}
